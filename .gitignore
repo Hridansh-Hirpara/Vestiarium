@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Build outputs & logs
+dist/
+build/
+.next/
+npm-debug.log*
+*.log
+
+# Local uploads / caches / OS / IDE
+uploads/
+tmp/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local secrets & R2 env files
+.env
+.env.*
+!.env.example
+r2.ev.local
+r2.env.local
+*.env.local
